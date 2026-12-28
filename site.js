@@ -38,7 +38,7 @@ function play(button, restart = false) {
   if (wasPlaying && !restart) return;
   const demo = button === listen;
   const line = lines[demo ? index : 0];
-  const audio = new Audio('assets/' + line.audio + '.mp3');
+  const audio = new Audio(typeof demoClips === 'undefined' ? 'assets/' + line.audio + '.mp3' : demoClips[line.audio]);
   current = audio;
   button.classList.add('playing');
   button.setAttribute('aria-label','停止播放');
