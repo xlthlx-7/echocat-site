@@ -1,0 +1,18 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8fbaff"/><stop offset=".62" stop-color="#ffe7be"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#9be1e5"/><stop offset="1" stop-color="#538bcb"/></linearGradient>
+  <path id="fir" d="M0 0L-11 29H-6L-17 50H-11L-22 76H22L11 50H17L6 29H11Z"/>
+  <g id="trees"><use href="#fir" x="20" y="28"/><use href="#fir" transform="translate(48) scale(1.45)"/><use href="#fir" x="82" y="18"/><use href="#fir" x="113" y="44"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h720v340H0z"/>
+<circle cx="465" cy="112" r="53" fill="#fff1ac"/>
+<path fill="#fff9e1" d="M154 72q18-14 35-11 23-39 57-7 21-5 34 10l42 8zm322 18q17-11 36-11 21-37 45-8 20-5 31 10l35 9z"/>
+<path fill="#858fc8" d="M0 134L154 76 316 169 412 119 459 160 576 99 720 145V240H0Z"/>
+<path fill="#536fac" d="M0 97Q180 116 309 211L403 173Q528 203 720 83V240H0Z"/>
+<path fill="url(#water)" d="M0 207h720v133H0z"/>
+<path fill="#ffedb8" d="M411 209h101l-57 6 40 3-68 3 53 5-44 3 65 8-115 3 60-8-35-4 38-5-49-5 49-5Z"/>
+<g fill="#245478"><use href="#trees" x="40" y="97"/><use href="#trees" transform="translate(171 156) scale(.58)"/><use href="#trees" x="571" y="111"/><path d="M0 152q176 31 326 66H0zm720 30-229 43h229z"/></g>
+<g fill="#173750"><use href="#trees" transform="translate(13 77) scale(2.45)"/><use href="#trees" transform="translate(580 100) scale(1.98)"/><path d="M0 247q230 7 330 93H0zm720 20q-195 6-283 73h283z"/></g>
+<path d="M302 82q9-1 14 6 2-8 11-10m9-15q7 0 11 5 3-8 10-9" stroke="#334168" fill="none" stroke-width="3" stroke-linecap="round"/>
+</svg>

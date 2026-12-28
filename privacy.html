@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · 跟读喵 EchoCat</title>
+  <meta name="description" content="了解跟读喵如何在本机处理网页音频、硬字幕、麦克风听写、练习材料和收藏，以及如何删除或导出记录。">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="wrap head">
+  <a class="brand" href="./"><img src="assets/mark.svg" alt="">跟读喵 <span>EchoCat</span></a>
+  <a class="button small dark" href="./">返回首页</a>
+</header>
+<main class="wrap policy">
+  <h1>隐私政策</h1>
+  <p>更新于 2026 年 12 月 28 日 · 适用于跟读喵 v0.4.2 和本官网</p>
+  <p>跟读喵无需注册。扩展在你的设备上识别字幕、转写视频原声和比对复述，不向开发者或第三方服务器上传练习内容，也不会用这些内容投放广告或训练模型。</p>
+  <h2>什么时候会读取网页和声音？</h2>
+  <p>当你点击扩展图标或使用快捷键开启跟读喵时，扩展会在当前标签页显示练习面板、读取网页标题、控制视频并采集这个标签页的音频，包括同一标签页中其他正在播放的声音。每次只处理一个练习页。点击面板的 × 或再次点击扩展图标即可结束练习、停止采集。</p>
+  <p>扩展在本机分析语音停顿和视频字幕区域，用于遮挡字幕、自动暂停、识别英文、提供重听和核对答案。字幕区域的画面可能显示在识别预览中，不会写入练习材料。原声临时缓存最长约 32 秒，跳转、继续或退出会清除当前缓存。只有你主动收藏的片段才会作为音频保存到本机。</p>
+  <h2>什么时候会用到麦克风？</h2>
+  <p>只有选择口头复述或开启本次练习的自动听写后，才会请求使用麦克风。跟读喵调用 Chrome 的本机英文语音识别，单次最多 2 分钟，不保存麦克风录音或你的原始作答。点击「说完了」即可结束本次复述。</p>
+  <p>本机听写可能需要浏览器下载英文语音包。若不支持本机识别，扩展不会切换至云端识别。你可以拒绝或在浏览器的网站设置中撤销麦克风权限，改用键盘输入。</p>
+  <h2>哪些内容会留在浏览器里？</h2>
+  <p>扩展使用本机存储保留字幕区域和转写偏好，并用会话存储标识当前练习标签页。练习时自动保存网页标题、练习时间、英文原句及来源、手动补录的字幕、逐词匹配与提示状态、作答和重听次数、人工标记及收藏。练习材料和收藏音频保存在当前浏览器配置的扩展数据库中，不通过跟读喵跨设备同步。</p>
+  <h2>如何查看、删除或导出？</h2>
+  <p>点击练习面板的书本图标即可查看记录。练习时再次点击已点亮的星标可以取消当前收藏。在材料页选择「删除这份材料」会删除该次练习及关联收藏。记录保留在本机，直到你删除或清除扩展数据。</p>
+  <p>「导出 HTML」会生成可离线阅读的文件，其中可能包含视频标题、练习记录、标记和选中的收藏原声。删除扩展内的记录不会删除已导出的文件。请自行保管或删除副本，分享前先检查内容。</p>
+  <h2>官网和外部服务</h2>
+  <p>本网站的互动演示使用预置样片，不请求麦克风。输入内容仅在当前页面用于比对，网站不主动保存或提交答案，也没有接入广告或第三方分析脚本。</p>
+  <p>官网和安装包由 GitHub Pages 托管。GitHub 会出于安全目的记录访问者的 IP 地址。详情见 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages 数据收集说明</a>和 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。视频平台和浏览器自身的数据处理由各自的隐私政策说明。</p>
+  <h2>政策更新与联系</h2>
+  <p>若数据处理方式发生变化，我们会在此更新政策、适用版本和日期。如有疑问，请通过<a href="https://github.com/xlthlx-7/echocat-site/issues">官网反馈页</a>联系我们。反馈内容公开可见，请勿提交个人信息、录音或含隐私的练习材料。</p>
+</main>
+<footer><div class="wrap"><a class="brand" href="./"><img src="assets/mark.svg" alt="">跟读喵 <span>EchoCat</span></a><a href="./#demo">使用演示</a><a href="./#install">安装教程</a></div></footer>
+</body>
+</html>
